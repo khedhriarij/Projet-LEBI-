@@ -1,0 +1,6 @@
+Statistique,Valeur,Description
+R² Ridge,0.31514021045918894,Variance expliquée
+MAE Ridge,3244.1196350638343,Erreur absolue moyenne
+R² RF,0.3151262007152822,Variance expliquée
+MAE RF,3101.359412232295,Erreur absolue moyenne
+Accuracy Classification,0.8920694509619896,Précision classification
